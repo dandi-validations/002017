@@ -1,0 +1,294 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:35:47,745 [    INFO] Validating 265 files
+2026-12-13 06:35:47,940 [ WARNING] No BIDS reference root provided.
+2026-12-13 06:35:47,940 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 06:35:48,004 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 06:35:48,005 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 06:35:49,113 [    INFO] [1/265] .bidsignore: OK
+2026-12-13 06:35:49,162 [    INFO] [2/265] participants.tsv: 1 issue
+2026-12-13 06:35:49,209 [    INFO] [3/265] README: OK
+2026-12-13 06:35:49,256 [    INFO] [4/265] dataset_description.json: 2339 issues
+2026-12-13 06:35:49,303 [    INFO] [5/265] samples.json: 1 issue
+2026-12-13 06:35:49,351 [    INFO] [6/265] participants.json: 1 issue
+2026-12-13 06:35:49,398 [    INFO] [7/265] samples.tsv: OK
+2026-12-13 06:35:49,447 [    INFO] [8/265] sub-005/micr/sub-005_sample-005_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:49,496 [    INFO] [9/265] sub-005/micr/sub-005_sample-005_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:49,543 [    INFO] [10/265] sub-005/micr/sub-005_sample-005_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:35:49,591 [    INFO] [11/265] sub-005/micr/sub-005_sample-005_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:49,637 [    INFO] [12/265] sub-005/micr/sub-005_sample-005_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:49,684 [    INFO] [13/265] sub-005/micr/sub-005_sample-005_chunk-03_CONF.json: 1 issue
+2026-12-13 06:35:49,732 [    INFO] [14/265] sub-023/micr/sub-023_sample-023_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:49,777 [    INFO] [15/265] sub-023/micr/sub-023_sample-023_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:49,825 [    INFO] [16/265] sub-023/micr/sub-023_sample-023_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:49,870 [    INFO] [17/265] sub-023/micr/sub-023_sample-023_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:49,919 [    INFO] [18/265] sub-040/micr/sub-040_sample-040_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:49,965 [    INFO] [19/265] sub-040/micr/sub-040_sample-040_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,013 [    INFO] [20/265] sub-040/micr/sub-040_sample-040_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,059 [    INFO] [21/265] sub-040/micr/sub-040_sample-040_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:50,105 [    INFO] [22/265] sub-024/micr/sub-024_sample-024_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:50,151 [    INFO] [23/265] sub-024/micr/sub-024_sample-024_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:50,199 [    INFO] [24/265] sub-024/micr/sub-024_sample-024_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,246 [    INFO] [25/265] sub-024/micr/sub-024_sample-024_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,295 [    INFO] [26/265] sub-052/micr/sub-052_sample-052_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:50,343 [    INFO] [27/265] sub-052/micr/sub-052_sample-052_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,390 [    INFO] [28/265] sub-052/micr/sub-052_sample-052_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:50,437 [    INFO] [29/265] sub-052/micr/sub-052_sample-052_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,488 [    INFO] [30/265] sub-008/micr/sub-008_sample-008_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:50,535 [    INFO] [31/265] sub-008/micr/sub-008_sample-008_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,582 [    INFO] [32/265] sub-008/micr/sub-008_sample-008_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:50,630 [    INFO] [33/265] sub-008/micr/sub-008_sample-008_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,679 [    INFO] [34/265] sub-010/micr/sub-010_sample-010_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,728 [    INFO] [35/265] sub-010/micr/sub-010_sample-010_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,773 [    INFO] [36/265] sub-010/micr/sub-010_sample-010_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:50,820 [    INFO] [37/265] sub-010/micr/sub-010_sample-010_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:50,871 [    INFO] [38/265] sub-015/micr/sub-015_sample-015_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,918 [    INFO] [39/265] sub-015/micr/sub-015_sample-015_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:50,972 [    INFO] [40/265] sub-015/micr/sub-015_sample-015_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:51,026 [    INFO] [41/265] sub-015/micr/sub-015_sample-015_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:51,076 [    INFO] [42/265] sub-004/micr/sub-004_sample-004_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:35:51,124 [    INFO] [43/265] sub-004/micr/sub-004_sample-004_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:51,172 [    INFO] [44/265] sub-004/micr/sub-004_sample-004_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:51,221 [    INFO] [45/265] sub-004/micr/sub-004_sample-004_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:51,269 [    INFO] [46/265] sub-004/micr/sub-004_sample-004_chunk-03_CONF.json: 1 issue
+2026-12-13 06:35:51,317 [    INFO] [47/265] sub-004/micr/sub-004_sample-004_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:51,366 [    INFO] [48/265] sub-039/micr/sub-039_sample-039_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:51,411 [    INFO] [49/265] sub-039/micr/sub-039_sample-039_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:51,457 [    INFO] [50/265] sub-039/micr/sub-039_sample-039_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:51,505 [    INFO] [51/265] sub-039/micr/sub-039_sample-039_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:51,553 [    INFO] [52/265] sub-047/micr/sub-047_sample-047_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:51,602 [    INFO] [53/265] sub-047/micr/sub-047_sample-047_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:51,648 [    INFO] [54/265] sub-047/micr/sub-047_sample-047_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:51,696 [    INFO] [55/265] sub-047/micr/sub-047_sample-047_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:51,745 [    INFO] [56/265] sub-027/micr/sub-027_sample-027_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:51,791 [    INFO] [57/265] sub-027/micr/sub-027_sample-027_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:51,838 [    INFO] [58/265] sub-027/micr/sub-027_sample-027_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:51,885 [    INFO] [59/265] sub-027/micr/sub-027_sample-027_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:51,933 [    INFO] [60/265] sub-045/micr/sub-045_sample-045_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:51,981 [    INFO] [61/265] sub-045/micr/sub-045_sample-045_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:52,028 [    INFO] [62/265] sub-045/micr/sub-045_sample-045_chunk-04_CONF.json: 1 issue
+2026-12-13 06:35:52,076 [    INFO] [63/265] sub-045/micr/sub-045_sample-045_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:35:52,124 [    INFO] [64/265] sub-045/micr/sub-045_sample-045_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:52,174 [    INFO] [65/265] sub-045/micr/sub-045_sample-045_chunk-03_CONF.json: 1 issue
+2026-12-13 06:35:52,222 [    INFO] [66/265] sub-045/micr/sub-045_sample-045_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:52,269 [    INFO] [67/265] sub-045/micr/sub-045_sample-045_chunk-04_CONF.ome.tif: 17 issues
+2026-12-13 06:35:52,318 [    INFO] [68/265] sub-030/micr/sub-030_sample-030_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:52,364 [    INFO] [69/265] sub-030/micr/sub-030_sample-030_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:52,411 [    INFO] [70/265] sub-030/micr/sub-030_sample-030_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:52,460 [    INFO] [71/265] sub-030/micr/sub-030_sample-030_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:52,507 [    INFO] [72/265] sub-018/micr/sub-018_sample-018_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:52,554 [    INFO] [73/265] sub-018/micr/sub-018_sample-018_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:52,601 [    INFO] [74/265] sub-018/micr/sub-018_sample-018_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:52,647 [    INFO] [75/265] sub-018/micr/sub-018_sample-018_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:52,696 [    INFO] [76/265] sub-020/micr/sub-020_sample-020_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:52,742 [    INFO] [77/265] sub-020/micr/sub-020_sample-020_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:52,788 [    INFO] [78/265] sub-020/micr/sub-020_sample-020_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:52,837 [    INFO] [79/265] sub-020/micr/sub-020_sample-020_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:52,886 [    INFO] [80/265] sub-058/micr/sub-058_sample-058_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:52,934 [    INFO] [81/265] sub-058/micr/sub-058_sample-058_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:52,982 [    INFO] [82/265] sub-058/micr/sub-058_sample-058_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,028 [    INFO] [83/265] sub-058/micr/sub-058_sample-058_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,077 [    INFO] [84/265] sub-054/micr/sub-054_sample-054_chunk-04_CONF.json: 1 issue
+2026-12-13 06:35:53,122 [    INFO] [85/265] sub-054/micr/sub-054_sample-054_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,168 [    INFO] [86/265] sub-054/micr/sub-054_sample-054_chunk-03_CONF.json: 1 issue
+2026-12-13 06:35:53,212 [    INFO] [87/265] sub-054/micr/sub-054_sample-054_chunk-04_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,257 [    INFO] [88/265] sub-054/micr/sub-054_sample-054_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:53,303 [    INFO] [89/265] sub-054/micr/sub-054_sample-054_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,350 [    INFO] [90/265] sub-054/micr/sub-054_sample-054_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:53,396 [    INFO] [91/265] sub-054/micr/sub-054_sample-054_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,443 [    INFO] [92/265] sub-017/micr/sub-017_sample-017_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,488 [    INFO] [93/265] sub-017/micr/sub-017_sample-017_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:53,534 [    INFO] [94/265] sub-017/micr/sub-017_sample-017_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:53,580 [    INFO] [95/265] sub-017/micr/sub-017_sample-017_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,629 [    INFO] [96/265] sub-032/micr/sub-032_sample-032_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:53,677 [    INFO] [97/265] sub-032/micr/sub-032_sample-032_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:53,722 [    INFO] [98/265] sub-032/micr/sub-032_sample-032_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,770 [    INFO] [99/265] sub-032/micr/sub-032_sample-032_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,816 [    INFO] [100/265] sub-019/micr/sub-019_sample-019_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,862 [    INFO] [101/265] sub-019/micr/sub-019_sample-019_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:53,907 [    INFO] [102/265] sub-019/micr/sub-019_sample-019_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:53,954 [    INFO] [103/265] sub-019/micr/sub-019_sample-019_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:54,004 [    INFO] [104/265] sub-016/micr/sub-016_sample-016_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:54,052 [    INFO] [105/265] sub-016/micr/sub-016_sample-016_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,098 [    INFO] [106/265] sub-016/micr/sub-016_sample-016_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,145 [    INFO] [107/265] sub-016/micr/sub-016_sample-016_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:54,194 [    INFO] [108/265] sub-051/micr/sub-051_sample-051_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:54,239 [    INFO] [109/265] sub-051/micr/sub-051_sample-051_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,287 [    INFO] [110/265] sub-003/micr/sub-003_sample-003_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:54,333 [    INFO] [111/265] sub-003/micr/sub-003_sample-003_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,381 [    INFO] [112/265] sub-003/micr/sub-003_sample-003_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:54,428 [    INFO] [113/265] sub-003/micr/sub-003_sample-003_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,476 [    INFO] [114/265] sub-053/micr/sub-053_sample-053_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,522 [    INFO] [115/265] sub-053/micr/sub-053_sample-053_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:54,571 [    INFO] [116/265] sub-001/micr/sub-001_sample-001_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,619 [    INFO] [117/265] sub-001/micr/sub-001_sample-001_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:54,667 [    INFO] [118/265] sub-001/micr/sub-001_sample-001_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:54,714 [    INFO] [119/265] sub-001/micr/sub-001_sample-001_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,762 [    INFO] [120/265] sub-043/micr/sub-043_sample-043_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:54,808 [    INFO] [121/265] sub-043/micr/sub-043_sample-043_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:54,855 [    INFO] [122/265] sub-043/micr/sub-043_sample-043_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,902 [    INFO] [123/265] sub-043/micr/sub-043_sample-043_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,951 [    INFO] [124/265] sub-031/micr/sub-031_sample-031_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:54,994 [    INFO] [125/265] sub-031/micr/sub-031_sample-031_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:55,041 [    INFO] [126/265] sub-031/micr/sub-031_sample-031_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:55,088 [    INFO] [127/265] sub-031/micr/sub-031_sample-031_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:55,137 [    INFO] [128/265] sub-007/micr/sub-007_sample-007_chunk-03_CONF.json: 1 issue
+2026-12-13 06:35:55,184 [    INFO] [129/265] sub-007/micr/sub-007_sample-007_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:55,233 [    INFO] [130/265] sub-007/micr/sub-007_sample-007_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:35:55,280 [    INFO] [131/265] sub-007/micr/sub-007_sample-007_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:55,326 [    INFO] [132/265] sub-007/micr/sub-007_sample-007_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:55,373 [    INFO] [133/265] sub-007/micr/sub-007_sample-007_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:55,420 [    INFO] [134/265] sub-012/micr/sub-012_sample-012_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:55,466 [    INFO] [135/265] sub-012/micr/sub-012_sample-012_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:55,515 [    INFO] [136/265] sub-012/micr/sub-012_sample-012_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:55,562 [    INFO] [137/265] sub-012/micr/sub-012_sample-012_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:35:55,609 [    INFO] [138/265] sub-012/micr/sub-012_sample-012_chunk-04_CONF.json: 1 issue
+2026-12-13 06:35:55,656 [    INFO] [139/265] sub-012/micr/sub-012_sample-012_chunk-03_CONF.json: 1 issue
+2026-12-13 06:35:55,702 [    INFO] [140/265] sub-012/micr/sub-012_sample-012_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:55,750 [    INFO] [141/265] sub-012/micr/sub-012_sample-012_chunk-04_CONF.ome.tif: 17 issues
+2026-12-13 06:35:55,797 [    INFO] [142/265] sub-055/micr/sub-055_sample-055_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:55,850 [    INFO] [143/265] sub-055/micr/sub-055_sample-055_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:55,896 [    INFO] [144/265] sub-055/micr/sub-055_sample-055_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:55,944 [    INFO] [145/265] sub-055/micr/sub-055_sample-055_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:55,992 [    INFO] [146/265] sub-034/micr/sub-034_sample-034_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:56,038 [    INFO] [147/265] sub-034/micr/sub-034_sample-034_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:56,087 [    INFO] [148/265] sub-034/micr/sub-034_sample-034_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:56,132 [    INFO] [149/265] sub-034/micr/sub-034_sample-034_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:56,182 [    INFO] [150/265] sub-044/micr/sub-044_sample-044_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:56,230 [    INFO] [151/265] sub-044/micr/sub-044_sample-044_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:56,279 [    INFO] [152/265] sub-044/micr/sub-044_sample-044_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:56,327 [    INFO] [153/265] sub-044/micr/sub-044_sample-044_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:56,375 [    INFO] [154/265] sub-021/micr/sub-021_sample-021_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:56,421 [    INFO] [155/265] sub-021/micr/sub-021_sample-021_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:56,470 [    INFO] [156/265] sub-021/micr/sub-021_sample-021_chunk-03_CONF.json: 1 issue
+2026-12-13 06:35:56,518 [    INFO] [157/265] sub-021/micr/sub-021_sample-021_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:56,566 [    INFO] [158/265] sub-021/micr/sub-021_sample-021_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:56,612 [    INFO] [159/265] sub-021/micr/sub-021_sample-021_chunk-04_CONF.ome.tif: 17 issues
+2026-12-13 06:35:56,660 [    INFO] [160/265] sub-021/micr/sub-021_sample-021_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:35:56,706 [    INFO] [161/265] sub-021/micr/sub-021_sample-021_chunk-04_CONF.json: 1 issue
+2026-12-13 06:35:56,755 [    INFO] [162/265] sub-048/micr/sub-048_sample-048_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:56,804 [    INFO] [163/265] sub-048/micr/sub-048_sample-048_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:56,851 [    INFO] [164/265] sub-048/micr/sub-048_sample-048_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:56,899 [    INFO] [165/265] sub-048/micr/sub-048_sample-048_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:56,947 [    INFO] [166/265] sub-013/micr/sub-013_sample-013_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:56,994 [    INFO] [167/265] sub-013/micr/sub-013_sample-013_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,041 [    INFO] [168/265] sub-013/micr/sub-013_sample-013_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:57,088 [    INFO] [169/265] sub-013/micr/sub-013_sample-013_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,138 [    INFO] [170/265] sub-046/micr/sub-046_sample-046_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:57,185 [    INFO] [171/265] sub-046/micr/sub-046_sample-046_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,231 [    INFO] [172/265] sub-046/micr/sub-046_sample-046_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:57,277 [    INFO] [173/265] sub-046/micr/sub-046_sample-046_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,324 [    INFO] [174/265] sub-057/micr/sub-057_sample-057_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,371 [    INFO] [175/265] sub-057/micr/sub-057_sample-057_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:57,418 [    INFO] [176/265] sub-057/micr/sub-057_sample-057_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,465 [    INFO] [177/265] sub-057/micr/sub-057_sample-057_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:57,512 [    INFO] [178/265] sub-038/micr/sub-038_sample-038_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,560 [    INFO] [179/265] sub-038/micr/sub-038_sample-038_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,607 [    INFO] [180/265] sub-038/micr/sub-038_sample-038_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:57,654 [    INFO] [181/265] sub-038/micr/sub-038_sample-038_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:57,701 [    INFO] [182/265] sub-038/micr/sub-038_sample-038_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,748 [    INFO] [183/265] sub-038/micr/sub-038_sample-038_chunk-03_CONF.json: 1 issue
+2026-12-13 06:35:57,798 [    INFO] [184/265] sub-042/micr/sub-042_sample-042_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,849 [    INFO] [185/265] sub-042/micr/sub-042_sample-042_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:57,896 [    INFO] [186/265] sub-042/micr/sub-042_sample-042_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:57,942 [    INFO] [187/265] sub-042/micr/sub-042_sample-042_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:57,992 [    INFO] [188/265] sub-002/micr/sub-002_sample-002_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:58,037 [    INFO] [189/265] sub-002/micr/sub-002_sample-002_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:58,085 [    INFO] [190/265] sub-002/micr/sub-002_sample-002_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:58,134 [    INFO] [191/265] sub-002/micr/sub-002_sample-002_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:58,183 [    INFO] [192/265] sub-036/micr/sub-036_sample-036_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:58,230 [    INFO] [193/265] sub-036/micr/sub-036_sample-036_chunk-03_CONF.json: 1 issue
+2026-12-13 06:35:58,279 [    INFO] [194/265] sub-036/micr/sub-036_sample-036_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:58,326 [    INFO] [195/265] sub-036/micr/sub-036_sample-036_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:58,373 [    INFO] [196/265] sub-036/micr/sub-036_sample-036_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:35:58,420 [    INFO] [197/265] sub-036/micr/sub-036_sample-036_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:58,467 [    INFO] [198/265] sub-022/micr/sub-022_sample-022_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:58,515 [    INFO] [199/265] sub-022/micr/sub-022_sample-022_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:58,563 [    INFO] [200/265] sub-022/micr/sub-022_sample-022_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:58,611 [    INFO] [201/265] sub-022/micr/sub-022_sample-022_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:58,657 [    INFO] [202/265] sub-033/micr/sub-033_sample-033_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:58,703 [    INFO] [203/265] sub-033/micr/sub-033_sample-033_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:58,749 [    INFO] [204/265] sub-033/micr/sub-033_sample-033_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:58,796 [    INFO] [205/265] sub-033/micr/sub-033_sample-033_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:58,845 [    INFO] [206/265] sub-014/micr/sub-014_sample-014_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:58,891 [    INFO] [207/265] sub-014/micr/sub-014_sample-014_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:58,940 [    INFO] [208/265] sub-014/micr/sub-014_sample-014_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:58,986 [    INFO] [209/265] sub-014/micr/sub-014_sample-014_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:59,035 [    INFO] [210/265] sub-006/micr/sub-006_sample-006_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:59,082 [    INFO] [211/265] sub-006/micr/sub-006_sample-006_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:59,128 [    INFO] [212/265] sub-006/micr/sub-006_sample-006_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:59,175 [    INFO] [213/265] sub-006/micr/sub-006_sample-006_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:59,224 [    INFO] [214/265] sub-011/micr/sub-011_sample-011_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:59,272 [    INFO] [215/265] sub-011/micr/sub-011_sample-011_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:59,320 [    INFO] [216/265] sub-011/micr/sub-011_sample-011_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:59,367 [    INFO] [217/265] sub-011/micr/sub-011_sample-011_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:59,416 [    INFO] [218/265] sub-037/micr/sub-037_sample-037_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:59,462 [    INFO] [219/265] sub-037/micr/sub-037_sample-037_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:59,510 [    INFO] [220/265] sub-009/micr/sub-009_sample-009_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:59,558 [    INFO] [221/265] sub-009/micr/sub-009_sample-009_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:59,604 [    INFO] [222/265] sub-009/micr/sub-009_sample-009_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:59,652 [    INFO] [223/265] sub-009/micr/sub-009_sample-009_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:59,703 [    INFO] [224/265] sub-028/micr/sub-028_sample-028_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:59,752 [    INFO] [225/265] sub-028/micr/sub-028_sample-028_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:35:59,801 [    INFO] [226/265] sub-028/micr/sub-028_sample-028_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:35:59,848 [    INFO] [227/265] sub-028/micr/sub-028_sample-028_chunk-01_CONF.json: 1 issue
+2026-12-13 06:35:59,896 [    INFO] [228/265] sub-041/micr/sub-041_sample-041_chunk-02_CONF.json: 1 issue
+2026-12-13 06:35:59,944 [    INFO] [229/265] sub-041/micr/sub-041_sample-041_chunk-04_CONF.json: 1 issue
+2026-12-13 06:35:59,989 [    INFO] [230/265] sub-041/micr/sub-041_sample-041_chunk-03_CONF.json: 1 issue
+2026-12-13 06:36:00,036 [    INFO] [231/265] sub-041/micr/sub-041_sample-041_chunk-01_CONF.json: 1 issue
+2026-12-13 06:36:00,083 [    INFO] [232/265] sub-041/micr/sub-041_sample-041_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,132 [    INFO] [233/265] sub-041/micr/sub-041_sample-041_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,179 [    INFO] [234/265] sub-041/micr/sub-041_sample-041_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,228 [    INFO] [235/265] sub-041/micr/sub-041_sample-041_chunk-04_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,278 [    INFO] [236/265] sub-026/micr/sub-026_sample-026_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,326 [    INFO] [237/265] sub-026/micr/sub-026_sample-026_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,371 [    INFO] [238/265] sub-026/micr/sub-026_sample-026_chunk-04_CONF.json: 1 issue
+2026-12-13 06:36:00,419 [    INFO] [239/265] sub-026/micr/sub-026_sample-026_chunk-04_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,467 [    INFO] [240/265] sub-026/micr/sub-026_sample-026_chunk-03_CONF.json: 1 issue
+2026-12-13 06:36:00,512 [    INFO] [241/265] sub-026/micr/sub-026_sample-026_chunk-02_CONF.json: 1 issue
+2026-12-13 06:36:00,560 [    INFO] [242/265] sub-026/micr/sub-026_sample-026_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,608 [    INFO] [243/265] sub-026/micr/sub-026_sample-026_chunk-01_CONF.json: 1 issue
+2026-12-13 06:36:00,657 [    INFO] [244/265] sub-029/micr/sub-029_sample-029_chunk-01_CONF.json: 1 issue
+2026-12-13 06:36:00,705 [    INFO] [245/265] sub-029/micr/sub-029_sample-029_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,756 [    INFO] [246/265] sub-050/micr/sub-050_sample-050_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,800 [    INFO] [247/265] sub-050/micr/sub-050_sample-050_chunk-02_CONF.json: 1 issue
+2026-12-13 06:36:00,848 [    INFO] [248/265] sub-050/micr/sub-050_sample-050_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,894 [    INFO] [249/265] sub-050/micr/sub-050_sample-050_chunk-01_CONF.json: 1 issue
+2026-12-13 06:36:00,942 [    INFO] [250/265] sub-025/micr/sub-025_sample-025_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:36:00,988 [    INFO] [251/265] sub-025/micr/sub-025_sample-025_chunk-02_CONF.json: 1 issue
+2026-12-13 06:36:01,034 [    INFO] [252/265] sub-025/micr/sub-025_sample-025_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:36:01,079 [    INFO] [253/265] sub-025/micr/sub-025_sample-025_chunk-01_CONF.json: 1 issue
+2026-12-13 06:36:01,128 [    INFO] [254/265] sub-035/micr/sub-035_sample-035_chunk-02_CONF.json: 1 issue
+2026-12-13 06:36:01,177 [    INFO] [255/265] sub-035/micr/sub-035_sample-035_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:36:01,228 [    INFO] [256/265] sub-035/micr/sub-035_sample-035_chunk-03_CONF.json: 1 issue
+2026-12-13 06:36:01,275 [    INFO] [257/265] sub-035/micr/sub-035_sample-035_chunk-01_CONF.json: 1 issue
+2026-12-13 06:36:01,323 [    INFO] [258/265] sub-035/micr/sub-035_sample-035_chunk-03_CONF.ome.tif: 17 issues
+2026-12-13 06:36:01,371 [    INFO] [259/265] sub-035/micr/sub-035_sample-035_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:36:01,418 [    INFO] [260/265] sub-056/micr/sub-056_sample-056_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:36:01,467 [    INFO] [261/265] sub-056/micr/sub-056_sample-056_chunk-01_CONF.json: 1 issue
+2026-12-13 06:36:01,517 [    INFO] [262/265] sub-049/micr/sub-049_sample-049_chunk-02_CONF.ome.tif: 17 issues
+2026-12-13 06:36:01,564 [    INFO] [263/265] sub-049/micr/sub-049_sample-049_chunk-01_CONF.ome.tif: 17 issues
+2026-12-13 06:36:01,609 [    INFO] [264/265] sub-049/micr/sub-049_sample-049_chunk-01_CONF.json: 1 issue
+2026-12-13 06:36:01,657 [    INFO] [265/265] sub-049/micr/sub-049_sample-049_chunk-02_CONF.json: 1 issue
+2026-12-13 06:36:01,688 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 2604
+By severity:
+  ERROR: 395
+  HINT: 1944
+  INFO: 265
+By validator:
+  bids-validator-deno: 2338
+  dandi: 266
+By standard:
+  BIDS: 2338
+  DANDI-LAYOUT: 266
+2026-12-13 06:36:01,690 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.35.45Z-4081.log
+2026-12-13 06:36:02,340 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.36.02Z-15514.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
